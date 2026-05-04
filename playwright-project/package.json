@@ -1,0 +1,17 @@
+{
+  "name": "itpm-pixelssuite-testing",
+  "version": "1.0.0",
+  "description": "Playwright automated testing for PixelsSuite.com - IT3040 ITPM Assignment 1",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

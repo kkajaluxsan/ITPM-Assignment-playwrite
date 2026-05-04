@@ -1,0 +1,2 @@
+Test Case ID,Feature Tested,Test Date,Test Time,Status,Screenshot Path,Notes
+Pos_Auto_001,Image Resizing,2026-05-02,12:27:43,Pass,./screenshots/Pos_Auto_001_image_resize_preview.png,Preview displayed correctly via canvas. Width and height input fields are visible. Download PNG button present.
